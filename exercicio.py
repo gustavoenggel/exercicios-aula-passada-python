@@ -1,4 +1,5 @@
 leituras = []
+#Estou editando pelo github
 
     #Função para solicitar ao usuario cinco informações.
 def solicitar_velocidade():
